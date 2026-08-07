@@ -1,0 +1,100 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('/images03/wallhaven-0jqkdp.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    min-height: 100vh; 
+    margin: 0; 
+    color: #ffffff;   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 3rem; 
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    
+    
+    opacity: 0;
+    animation: down 1.2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+p {
+    margin: 20px 0 35px 0; 
+    font-size: 1.2rem;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+    
+    
+    opacity: 0;
+    animation: pop 1.5s ease-out forwards;
+    animation-delay: 0.2s; 
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #00b4db, #0083b0, #b00083);
+    background-size: 200% auto;
+    color: #ffffff;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 180, 219, 0.4);
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    opacity: 0;
+    animation: slide 1.2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    animation-delay: 0.5s;
+}
+
+
+button:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 25px rgba(176, 0, 131, 0.7);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+@keyframes down {
+    0% {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pop {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@keyframes slide {
+    0% {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

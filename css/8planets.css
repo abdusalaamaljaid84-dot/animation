@@ -1,0 +1,234 @@
+
+.parent {
+    width: 100vw;
+    height: 135vh; /* Reduced slightly so there is natural space for the button below */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    position: relative;
+    /* Remove margin-top if it's pushing the whole system down unnecessarily */
+}
+
+/* Give ALL orbits absolute positioning so they sit perfectly on top of each other */
+.orbit8, .orbit7, .orbit6, .orbit5, .orbit4, .orbit3, .orbit2, .orbit {
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Made them slightly translucent for a sleeker look */
+    border-radius: 50%;
+}
+
+/* Now clean up your individual sizes (remove the margin:auto and position:relative) */
+.orbit8 { width: 800px; height: 800px; }
+.orbit7 { width: 700px; height: 700px; }
+.orbit6 { width: 600px; height: 600px; }
+.orbit5 { width: 500px; height: 500px; }
+.orbit4 { width: 400px; height: 400px; }
+.orbit3 { width: 300px; height: 300px; }
+.orbit2 { width: 200px; height: 200px; }
+.orbit  { width: 100px; height: 100px; }
+
+
+
+.neptune{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 32s linear infinite;
+}
+.uranus{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 28s linear infinite;
+}
+.saturn{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 24s linear infinite;
+}
+.jupiter{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 20s linear infinite;
+}
+.mars{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 16s linear infinite;
+}
+.earth{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 12s linear infinite;
+}
+.venus{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 8s linear infinite;
+}
+.mercury{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+animation:spin 4s linear infinite;
+}
+.planet1{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #4d7cfe, #1a3c8a);
+}
+.planet2{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #b3e5fc, #4fc3f7);
+}
+.planet3{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #f4e2bb, #bc986a);
+}
+.planet4{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #d4a373, #7f5539);
+}
+.planet5{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #e0533c, #8c1c0d);
+}
+.planet6{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #2b82c9, #1d4e89);
+}
+.planet7{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #e3bb76, #a16a24);
+}
+.planet8{
+width:18px;
+height:18px;
+border-radius:50%;
+position:absolute;
+top:-9px;
+left:50%;
+transform:translateX(-50%);
+background: radial-gradient(circle, #ece0d1, #988a76);
+}
+body {
+    background: url(/images03/wallhaven-j5mj9w.png);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 200vh;
+    margin: 0;
+    padding-bottom: 50px; /* Gives some breathing room at the very bottom */
+}
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+
+}
+h1{
+    text-align: center;
+    color: white;
+}
+.sun {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #fffa65, #ffaf40, #ff3f34);
+    box-shadow: 0 0 30px #ffaf40, 
+                0 0 60px #ff3f34, 
+                0 0 100px rgba(255, 63, 52, 0.4); 
+}
+button {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.9);
+    color: #0b0d19; 
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+    margin-top: 50px; 
+    margin-left: 25px;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #00b4db, #b00083);
+    color: #ffffff;
+    transform: scale(1.05) translateY(-2px); 
+    box-shadow: 0 8px 25px rgba(0, 180, 219, 0.6);
+}
+
+button:active {
+    transform: scale(0.98);
+}
